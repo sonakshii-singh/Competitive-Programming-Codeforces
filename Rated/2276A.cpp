@@ -14,7 +14,7 @@ int main() {
             cout << -1 << '\n';
         }
         else {
-            cout << min(b, a / 2) << '\n';
+            cout << min(b, a - b) << '\n';
         }
     }
 
