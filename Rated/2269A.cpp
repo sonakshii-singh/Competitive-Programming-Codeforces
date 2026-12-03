@@ -12,9 +12,11 @@ int main() {
 
         long long ans = 0;
 
-        for (int i = 0; i < k; i++) {
-            ans += (1LL << (n - k + i));
+        for (int i = 0; i < k - 1; i++) {
+            ans += 2;
         }
+
+        ans += (1LL << (n - k + 1));
 
         cout << ans << '\n';
     }
