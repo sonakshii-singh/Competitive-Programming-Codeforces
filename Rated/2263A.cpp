@@ -1,25 +1,13 @@
-
 #include <bits/stdc++.h>
 using namespace std;
-
 int main() {
-    int t;
-    cin >> t;
-
+    int t; scanf("%d", &t);
     while (t--) {
-        int n;
-        cin >> n;
-
-        vector<int> a(n);
+        int n, k = 0; 
+        scanf("%d", &n);
         for (int i = 0; i < n; i++) {
-            cin >> a[i];
-        }
-
-        if (a[0] == 1 || a[n-1] == 1)
-            cout << "Bessie\n";
-        else
-            cout << "Elsie\n";
+             int x; scanf("%d", &x); k += x; 
+            }
+        puts(k > (n - 1) / 2 ? "Bessie" : "Elsie");
     }
-
-    return 0;
 }
